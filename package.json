@@ -1,0 +1,25 @@
+{
+  "name": "design-tokens-pipeline",
+  "version": "0.1.0",
+  "description": "Turn one tokens.json into CSS custom properties, a Tailwind theme, and TypeScript types. With watch mode.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "build": "tsx scripts/build.ts",
+    "watch": "tsx scripts/build.ts --watch",
+    "dev": "tsx scripts/build.ts --watch",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "chokidar": "4.0.3"
+  },
+  "devDependencies": {
+    "@eslint/js": "9.17.0",
+    "@types/node": "22.10.5",
+    "eslint": "9.17.0",
+    "tsx": "4.19.2",
+    "typescript": "5.7.3",
+    "typescript-eslint": "8.19.1"
+  }
+}
